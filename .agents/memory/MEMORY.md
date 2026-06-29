@@ -1,0 +1,1 @@
+- [UNIVELPAY setup](univelpay-setup.md) — startup script, vite proxy, and broken syntax fixes needed to run this project
